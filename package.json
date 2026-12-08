@@ -1,15 +1,17 @@
 {
 	"name": "@sarendipitee/screencast-director",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Playwright + FFmpeg screencast director with natural Fitts's Law pointer motion, mandatory pacing, stateful clamped zooms, editorial clock omissions, and seamless looping.",
 	"type": "module",
-	"main": "./dist/index.js",
+	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"exports": {
 		".": {
 			"types": "./dist/index.d.ts",
-			"import": "./dist/index.js"
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs",
+			"default": "./dist/index.js"
 		}
 	},
 	"files": [
