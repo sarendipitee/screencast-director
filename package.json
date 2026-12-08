@@ -1,0 +1,68 @@
+{
+	"name": "@sarendipitee/screencast-director",
+	"version": "0.1.0",
+	"description": "Playwright + FFmpeg screencast director with natural Fitts's Law pointer motion, mandatory pacing, stateful clamped zooms, editorial clock omissions, and seamless looping.",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"license": "MIT",
+	"author": "Saren <saren@dumstruck.com>",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/sarendipitee/screencast-director.git"
+	},
+	"homepage": "https://github.com/sarendipitee/screencast-director#readme",
+	"bugs": {
+		"url": "https://github.com/sarendipitee/screencast-director/issues"
+	},
+	"keywords": [
+		"playwright",
+		"screencast",
+		"ffmpeg",
+		"demo-video",
+		"marketing-video",
+		"zoompan",
+		"pointer-animation"
+	],
+	"engines": {
+		"node": ">=20"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"scripts": {
+		"build": "tsup",
+		"prepare": "tsup",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
+	},
+	"peerDependencies": {
+		"playwright": ">=1.40.0"
+	},
+	"peerDependenciesMeta": {
+		"playwright": {
+			"optional": false
+		}
+	},
+	"devDependencies": {
+		"@types/node": "^22.15.3",
+		"playwright": "^1.52.0",
+		"tsup": "^8.4.0",
+		"typescript": "^5.8.3",
+		"vitest": "^3.1.2"
+	}
+}
